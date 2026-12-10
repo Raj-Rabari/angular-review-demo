@@ -1,0 +1,46 @@
+:root {
+  --bg: #0f1220;
+  --panel: #191d30;
+  --line: #2a3050;
+  --text: #eef0fb;
+  --muted: #9aa3c7;
+  --accent: #7c8cff;
+  --star: #ffc94d;
+  --danger: #ff6b81;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 28px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  align-items: start;
+  gap: 16px;
+  margin-top: 24px;
+}

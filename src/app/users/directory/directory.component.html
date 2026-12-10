@@ -1,0 +1,12 @@
+<h1>Directory</h1>
+
+@if (users(); as list) {
+  <p class="muted">{{ list.length }} people</p>
+  <div class="grid">
+    @for (user of list; track user.id) {
+      <app-user-card [user]="user" />
+    }
+  </div>
+} @else {
+  <p class="muted">Loading…</p>
+}

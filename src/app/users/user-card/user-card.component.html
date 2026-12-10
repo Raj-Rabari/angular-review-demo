@@ -1,0 +1,15 @@
+<div class="top">
+  <span class="avatar">{{ initials() }}</span>
+  <div class="who">
+    <strong>{{ user().name }}</strong>
+    <span class="muted">{{ user().role }} · {{ user().team }}</span>
+  </div>
+</div>
+
+<button type="button" class="link" (click)="toggleBio()">
+  {{ expanded() ? 'Hide bio' : 'Show bio' }}
+</button>
+
+@if (expanded()) {
+  <div class="bio" [innerHTML]="user().bio"></div>
+}
