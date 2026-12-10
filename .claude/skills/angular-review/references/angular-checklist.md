@@ -28,6 +28,8 @@ Check each item only when it is relevant to the diff. Version notes say when a r
   filter or get replaced reuses the wrong DOM nodes. Track by a stable id.
 - **Typed reactive forms.** `form.value` omits disabled controls; use `getRawValue()` when they're
   needed.
+  - **Don't flag** an initial emission from `valueChanges` or `statusChanges`. They emit only on
+    later changes, never on subscribe, unless the code adds `startWith()`.
 - **Routing.** Using `route.snapshot.paramMap` in a component the router reuses when only the param
   changes (detail → detail navigation). Use the `paramMap` observable or input binding.
 - **Building URLs and queries.** User input put into URLs without `encodeURIComponent` or
