@@ -3,7 +3,17 @@
   <div class="who">
     <strong>{{ user().name }}</strong>
     <span class="muted">{{ user().role }} · {{ user().team }}</span>
+    <span class="muted">{{ formatTenure(user().joinedOn) }}</span>
   </div>
+  <button
+    type="button"
+    class="star"
+    aria-label="Toggle favourite"
+    [class.on]="favourites.has(user())"
+    (click)="favourites.toggle(user())"
+  >
+    ★
+  </button>
 </div>
 
 <button type="button" class="link" (click)="toggleBio()">
@@ -11,5 +21,5 @@
 </button>
 
 @if (expanded()) {
-  <div class="bio" [innerHTML]="user().bio"></div>
+  <div class="bio" [innerHTML]="bio()"></div>
 }

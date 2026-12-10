@@ -1,0 +1,25 @@
+input {
+  width: 100%;
+  margin-top: 16px;
+  padding: 14px 18px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: 18px;
+}
+
+input:focus {
+  outline: 2px solid var(--accent);
+}
+
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4ade80;
+}
+
+.error {
+  color: var(--danger);
+}

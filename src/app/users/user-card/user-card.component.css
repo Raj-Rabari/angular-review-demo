@@ -35,6 +35,21 @@
   font-size: 14px;
 }
 
+.star {
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--line);
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.star.on {
+  color: var(--star);
+}
+
 .link {
   margin-top: 12px;
   padding: 0;

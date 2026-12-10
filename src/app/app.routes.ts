@@ -6,4 +6,9 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./users/directory/directory.component').then((m) => m.DirectoryComponent),
   },
+  {
+    path: 'search',
+    loadComponent: () =>
+      import('./users/search/user-search.component').then((m) => m.UserSearchComponent),
+  },
 ];

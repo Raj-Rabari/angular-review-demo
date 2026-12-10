@@ -4,7 +4,9 @@
     <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
       Directory
     </a>
+    <a routerLink="/search" routerLinkActive="active">Search</a>
   </nav>
+  <span class="favourites">★ {{ favouriteCount() }}</span>
 </header>
 
 <main>

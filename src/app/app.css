@@ -25,6 +25,13 @@ nav a.active {
   color: var(--accent);
 }
 
+.favourites {
+  margin-left: auto;
+  color: var(--star);
+  font-size: 20px;
+  font-weight: 700;
+}
+
 main {
   max-width: 1080px;
   margin: 0 auto;

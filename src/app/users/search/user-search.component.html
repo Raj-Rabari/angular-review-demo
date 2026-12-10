@@ -1,0 +1,19 @@
+<h1>Find people</h1>
+<p class="muted"><span class="dot"></span> {{ online() }} online now</p>
+
+<input
+  type="search"
+  placeholder="Search by name, role or team"
+  aria-label="Search people"
+  [formControl]="query"
+/>
+
+@if (error()) {
+  <p class="error" role="alert">{{ error() }}</p>
+}
+
+<div class="grid">
+  @for (user of results(); track $index) {
+    <app-user-card [user]="user" />
+  }
+</div>

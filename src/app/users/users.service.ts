@@ -11,4 +11,8 @@ export class UsersService {
   getAll(): Observable<User[]> {
     return this.http.get<User[]>('/api/users');
   }
+
+  search(term: string): Observable<User[]> {
+    return this.http.get<User[]>(`/api/users/search?q=${term}`);
+  }
 }
